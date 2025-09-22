@@ -1,0 +1,9 @@
+streamlit==1.49.1
+torch==2.2.2
+transformers==4.53.2
+captum==0.8.0
+datasets==2.18.0
+matplotlib==3.8.3
+plotly==6.3.0
+numpy==1.26.4
+
