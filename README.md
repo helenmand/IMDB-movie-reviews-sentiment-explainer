@@ -1,10 +1,17 @@
 # 🎬 DistilBERT Sentiment Analysis on IMDB Reviews
 
 ## 🔎 Overview
-This project fine-tunes a DistilBERT Transformer for binary sentiment classification on movie reviews from the Stanford IMDB dataset. The model is deployed through a Streamlit app, enabling real-time predictions on custom reviews or test samples. Each prediction is accompanied by a softmax-based confidence score and token-level attribution visualizations, generated using Layer Integrated Gradients, to reveal which words most strongly influenced the model’s decision.
+This project fine-tunes a DistilBERT Transformer for binary sentiment classification on movie reviews from the Stanford IMDB dataset. The model is deployed through a Streamlit app, enabling real-time predictions on custom reviews or test samples. Each prediction is accompanied by a softmax-based confidence score and token-level attribution visualisations, generated using Layer Integrated Gradients, to reveal which words most strongly influenced the model’s decision.
 
 <div style="display: flex; justify-content: space-between;">
-  <img src="images/demo.png" alt="app-demo" style="width: 100%;">
+  <img src="images/demo.png" alt="app-demo" style="width: 80%;">
+</div>
+
+## 🗒️ Performance 
+The fine-tuned model achieved a 93% F1-score and performed symmetrically well on both positive and negative reviews.
+
+<div style="display: flex; justify-content: space-between;">
+  <img src="images/conf_matrix.png" alt="confusion-matrix" style="width: 30%;">
 </div>
 
 ## ⚙️ Methodology
